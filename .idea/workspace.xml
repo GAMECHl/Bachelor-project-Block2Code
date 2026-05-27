@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d57af2a0-8ee0-4054-a298-c5e207a98902" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/GAMECHI/Downloads/codequest" value="3D8mdoaMjNOJY5PfAmyPJx5smgA" />
+    </persistenceIdMap>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/block2code-frontend/src/components/BlocklyEditor.jsx" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3D8mdoaMjNOJY5PfAmyPJx5smgA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/GAMECHI/Downloads/codequest/.idea&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\WebStorm 2025.1.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\GAMECHI\Downloads\codequest\.idea" />
+      <recent name="C:\Users\GAMECHI\Downloads\codequest_project\codequest\public" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\GAMECHI\Downloads\codequest_project\codequest\public" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.28774.2" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d57af2a0-8ee0-4054-a298-c5e207a98902" name="Changes" comment="" />
+      <created>1777672161775</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777672161775</updated>
+      <workItem from="1777672162684" duration="2652000" />
+      <workItem from="1777689911366" duration="2160000" />
+      <workItem from="1777692358846" duration="151000" />
+      <workItem from="1777755710654" duration="4189000" />
+      <workItem from="1777775592724" duration="6129000" />
+      <workItem from="1777917600009" duration="1514000" />
+      <workItem from="1778057407225" duration="448000" />
+      <workItem from="1778160369548" duration="9977000" />
+      <workItem from="1778266702552" duration="3319000" />
+      <workItem from="1778335446263" duration="6724000" />
+      <workItem from="1778432072324" duration="875000" />
+      <workItem from="1778432999140" duration="2080000" />
+      <workItem from="1778502358790" duration="4521000" />
+      <workItem from="1778512820477" duration="4264000" />
+      <workItem from="1778529141911" duration="82000" />
+      <workItem from="1778530292042" duration="303000" />
+      <workItem from="1778530855973" duration="683000" />
+      <workItem from="1778531570176" duration="160000" />
+      <workItem from="1778695043415" duration="910000" />
+      <workItem from="1778867277999" duration="5654000" />
+      <workItem from="1778978211343" duration="2315000" />
+      <workItem from="1779094769810" duration="282000" />
+      <workItem from="1779112742510" duration="231000" />
+      <workItem from="1779190388153" duration="21000" />
+      <workItem from="1779277154704" duration="3000" />
+      <workItem from="1779277533289" duration="1117000" />
+      <workItem from="1779373354770" duration="474000" />
+      <workItem from="1779426893544" duration="919000" />
+      <workItem from="1779897184677" duration="303000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
